@@ -120,12 +120,7 @@ Cuadros de mando de ventas y marketing: lógica de negocio pasada de Power BI (D
 <p align="center"><sub>Cada cactus es una semana de mis commits &nbsp;·&nbsp; <a href="https://rodrigo160701.github.io/Rodrigo160701/"><b>Haz clic para jugar</b></a></sub></p>
 
 <!-- RECENT:START -->
-### Lo último
 
-- `14 nov 2026` / **PR ABIERTA** [#35](https://github.com/thomas-more-devops/taskflow-group-3-IADI3/pull/35) / [taskflow-group-3-IADI3](https://github.com/thomas-more-devops/taskflow-group-3-IADI3)
-- `14 nov 2026` / **PR REVISADA** [#34](https://github.com/thomas-more-devops/taskflow-group-3-IADI3/pull/34) / [taskflow-group-3-IADI3](https://github.com/thomas-more-devops/taskflow-group-3-IADI3)
-- `14 nov 2026` / **PR REVISADA** [#33](https://github.com/thomas-more-devops/taskflow-group-3-IADI3/pull/33) / [taskflow-group-3-IADI3](https://github.com/thomas-more-devops/taskflow-group-3-IADI3)
-- `14 nov 2026` / **PR REVISADA** [#31](https://github.com/thomas-more-devops/taskflow-group-3-IADI3/pull/31) / [taskflow-group-3-IADI3](https://github.com/thomas-more-devops/taskflow-group-3-IADI3)
 <!-- RECENT:END -->
 
 ---
